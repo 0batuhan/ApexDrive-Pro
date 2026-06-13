@@ -147,9 +147,8 @@ function initTheme() {
     if (!themeToggle) return;
 
     const savedTheme = localStorage.getItem('masktrack_theme_mode');
-    const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     
-    if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
+    if (savedTheme === 'dark') {
         document.documentElement.classList.add('dark');
     } else {
         document.documentElement.classList.remove('dark');
