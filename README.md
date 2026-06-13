@@ -1,55 +1,58 @@
-# 🚀 ApexDrive Pro - Proje Yönetim Portalı
+<p align="center">
+  <img src="https://img.shields.io/badge/ApexDrive--Pro-Project%20Portal-2563eb?style=for-the-badge&logo=microchip&logoColor=white" alt="ApexDrive Pro Logo" />
+</p>
 
-**ApexDrive Pro Proje Yönetim Portalı**, yeni nesil Thunderbolt 4 Hub & NVMe SSD ürün geliştirme projesinin (ApexDrive Pro) tüm kapsam, zaman planı (WBS/Gantt), bütçe, kaynak, risk ve kalite güvence aşamalarını uçtan uca izlemek, simüle etmek ve yönetmek için tasarlanmış premium, etkileşimli ve tamamen istemci tarafında (Client-Side) çalışan bir Tek Sayfa Uygulamadır (SPA).
+<h1 align="center">🚀 ApexDrive Pro - Proje Yönetim Portalı</h1>
+
+<p align="center">
+  <strong>Yeni Nesil Aktif Soğutmalı Hibrit Depolama & Thunderbolt 4 Hub Çözümü için Uçtan Uca Proje Yönetim ve Simülasyon Platformu</strong>
+</p>
+
+<p align="center">
+  <a href="#-teknolojik-altyapı"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /></a>
+  <a href="#-teknolojik-altyapı"><img src="https://img.shields.io/badge/Vanilla%20CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /></a>
+  <a href="#-teknolojik-altyapı"><img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
+  <a href="#-teknolojik-altyapı"><img src="https://img.shields.io/badge/JavaScript%20(ES6+)-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" /></a>
+  <a href="#-teknolojik-altyapı"><img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" /></a>
+  <img src="https://img.shields.io/badge/LocalStorage-Kaydedici-blue?style=flat-square&logo=database&logoColor=white" alt="Local Storage" />
+  <img src="https://img.shields.io/badge/Karanlık%20Mod-Uyumlu-darkgreen?style=flat-square" alt="Karanlık Mod" />
+</p>
 
 ---
 
-## 📋 Proje Özeti ve Kapsamı
+## 📋 Proje Tanımı ve Amacı
 
-Bu portal, **ApexDrive Pro: Yeni Nesil Aktif Soğutmalı Hibrit Depolama & Hub Çözümü** projesinin 60 günlük yaşam döngüsünü yönetir. Proje, donanım tasarımı ve termal mühendislik gibi şelale (Waterfall) disiplinlerinin yanı sıra firmware ve yazılım entegrasyonu gibi çevik (Agile) süreçleri barındıran hibrit bir yönetim yapısına sahiptir.
+**ApexDrive Pro Proje Yönetim Portalı**, yeni nesil aktif maglev fanlı ve CNC gövdeli Thunderbolt 4 Hub & NVMe SSD ürün geliştirme projesinin (ApexDrive Pro) tüm kapsam, zaman planı (WBS/Gantt), bütçe, kaynak, risk ve kalite güvence aşamalarını uçtan uca izlemek, simüle etmek ve yönetmek için tasarlanmış **premium, etkileşimli ve tamamen istemci tarafında (Client-Side) çalışan bir Tek Sayfa Uygulamadır (SPA)**.
 
-*   **Toplam Proje Süresi:** 60 Gün (G16 - G60 zaman aralığı ölçeğinde)
-*   **Proje Başlangıcı / Bitişi:** Gün 16 - Gün 60
-*   **Proje Bütçesi:** ₺850.000 (Düzenlenebilir / Değiştirilebilir)
-*   **Harcanan Bütçe:** ₺380.000
-*   **Genel Proje İlerlemesi:** %42 (İlk durum varsayılanı)
+Bu portal, donanım tasarımı ve termal mühendislik gibi **Şelale (Waterfall)** disiplinlerinin yanı sıra firmware ve yazılım entegrasyonu gibi **Çevik (Agile)** süreçleri barındıran hibrit bir yönetim yapısını canlandırır.
 
----
-
-## 🛠️ Teknolojik Altyapı
-
-Portal, modern web standartlarına ve performans kurallarına uygun olarak geliştirilmiştir:
-
-*   **Arayüz Yapısı (Core):** Semantik HTML5 ve optimize edilmiş DOM yönetimi.
-*   **Tasarım Sistemi & CSS:** Premium Vanilla CSS değişkenleri + dinamik yerleşimler için Tailwind CSS (Play CDN). Karanlık ve aydınlık mod tam uyumluluğu.
-*   **İş Mantığı (Logic):** Vanilla JavaScript (ES6+) ile durum yönetimi (State Management) ve localStorage veri kalıcılığı.
-*   **Grafikler & İstatistikler:** Karşılaştırmalı bütçe ve aşama grafiklerinin render edilmesi için **Chart.js**.
-*   **Zaman Çizelgesi & Gantt:** Matematiksel CPM (Kritik Yol Metodu) hesaplamalarını ve SVG tabanlı dinamik çizimleri gerçekleştiren özel Gantt motoru.
-*   **İkon Seti & Tipografi:** FontAwesome 6.4.0 vektörel ikon kütüphanesi ve Google Fonts Outfit yazı tipi.
+### Proje Özeti:
+*   **Toplam Proje Süresi:** 60 Gün (G16 - G60 zaman ölçeğinde)
+*   **Proje Bütçesi:** ₺850.000 (Dinamik düzenlenebilir)
+*   **Harcanan Bütçe:** ₺380.000 (Anlık güncellenir)
+*   **Genel Proje İlerlemesi:** %42 (WBS görev ağırlıklarına göre otomatik hesaplanır)
 
 ---
 
 ## 💎 Temel Modüller ve Yetenekler
 
 ### 1. Durum Gösterge Paneli (Dashboard & KPIs)
-*   **Genel Proje İlerlemesi:** WBS görev ağırlıklarına (sürelerine) göre otomatik olarak hesaplanan, dairesel ve yatay göstergelere sahip premium ilerleme barı.
-*   **KPI Kartları:** Proje Faz Sayısı (4 Faz), Toplam Görev Sayısı (22 Görev), Tamamlanan/Aktif Görev Dağılımı ve Dinamik Toplam Bütçe kartları.
+*   **Dinamik İlerleme Göstergeleri:** WBS görev sürelerine göre otomatik olarak hesaplanan, dairesel ve yatay ilerleme barları.
+*   **KPI Kartları:** Proje Faz Sayısı (4 Faz), Toplam Görev Sayısı, Tamamlanan/Aktif Görev Dağılımı ve Dinamik Toplam Bütçe kartları.
 *   **Dinamik Bütçe Düzenleme:** Toplam Proje Bütçesi kartı yanındaki düzenleme butonu sayesinde bütçe miktarı kullanıcı tarafından dinamik olarak değiştirilebilir. Değişiklik anında tüm sayfalardaki göstergelere yansıtılır ve tarayıcı hafızasına (`localStorage`) kaydedilir.
-*   **İlerleme Grafikleri:**
-    *   *Grafik 1: Proje Fazları Süre ve Durumu:* Fazların sürelerini ve tamamlanma durumlarını gösteren renk kodlu çubuk grafik.
-    *   *Grafik 2: Ekip Efor ve Maliyet Dağılımı:* Ekip üyelerinin atandığı görev sayılarını ve harcadıkları efor gün sayılarını gösteren karşılaştırmalı grafik.
+*   **İlerleme Grafikleri (Chart.js):**
+    *   *Proje Fazları Süre ve Durumu:* Fazların sürelerini ve tamamlanma durumlarını gösteren renk kodlu çubuk grafik.
+    *   *Ekip Efor ve Maliyet Dağılımı:* Ekip üyelerinin atandığı görev sayılarını ve harcadıkları efor gün sayılarını gösteren karşılaştırmalı grafik.
 
 ### 2. Gelişmiş Gantt Şeması (Zaman Tüneli)
 *   **G16-G60 Zaman Ölçeği:** Proje zaman çizelgesi, projenin gerçek takvimine uygun olarak G16 gününden başlayarak G60 gününe kadar 45 günlük bir süreyi ölçekler.
-*   **Sorumlu Bilgisi (In-line Assignees):** Sol WBS listesindeki tüm görev isimleri `Görev Adı (Sorumlu Kişi)` formatında render edilir.
-*   **Gantt Bölünmüş Panel Scroll Senkronizasyonu:** Sol taraftaki WBS görev listesi ile sağ taraftaki SVG Gantt zaman tüneli dikey eksende 1:1 senkronize şekilde kayar.
+*   **Bölünmüş Panel Scroll Senkronizasyonu:** Sol taraftaki WBS görev listesi ile sağ taraftaki SVG Gantt zaman tüneli dikey eksende 1:1 senkronize şekilde kayar.
 *   **Kritik Yol Analizi (CPM):** Projenin en uzun yolu (kritik yol) üzerinde bulunan görevler kırmızı renkli çubuklar ile gösterilir.
 *   **Gantt Görsel Bileşenleri:**
     *   *Faz Özet Çubukları:* Ana fazları temsil eden, kenarları aşağı doğru kıvrılan MS Project stili özet çubukları.
     *   *Milestone (Kilometre Taşları):* Sarı elmas sembolleriyle gösterilen sıfır süreli kritik onay noktaları.
-    *   *Görev İlerleme Göstergeleri:* Görev çubuklarının içinde, görevin tamamlanma durumunu (%100 tamamlandı, %50 devam ediyor, %0 bekliyor) gösteren yarı saydam dolgu barları.
     *   *Ortogonal Bağımlılık Çizgileri:* Görevler arasındaki öncül-ardıl (dependency) ilişkilerini gösteren dinamik SVG okları. Kritik yoldaki bağımlılıklar kalın kırmızı çizgiyle vurgulanır.
-    *   *Etiketler:* Gantt barlarının hemen sağında sorumlu kişinin adı in-line olarak yazar.
+    *   *Sorumlu Bilgisi (In-line Assignees):* Gantt barlarının hemen sağında sorumlu kişinin adı in-line olarak yazar.
 
 ### 3. İş Kırılım Yapısı & Görev Tablosu (WBS Grid)
 *   Görev ekleme, düzenleme ve silme yeteneğine sahip interaktif tablo.
@@ -84,121 +87,141 @@ ApexDrive Pro'nun aktif maglev fanlı ve CNC gövdeli termal yapısını test ed
 
 ---
 
-## 📊 Proje Veri Yapısı ve Hiyerarşisi
+## 🛠️ Teknolojik Altyapı
 
-### FAZ 1: BAŞLATMA VE PLANLAMA (Zaman Aralığı: G16-25)
-*Genel Sorumlu: Batuhan Özdoğan*
+Portal, modern web standartlarına ve performans kurallarına uygun olarak geliştirilmiştir:
 
-1.  **Pazar analizi ve rakip harici SSD/Hub benchmark testleri (Batuhan Özdoğan)**
-    *   Süre: 3 Gün (G16-18) | Öncül: Yok | Durum: Tamamlandı | Durum: Kritik Yol
-2.  **M1: Endüstriyel Tasarım ve Isı Dağılımı (CNC) Onayı (Halil İbrahim Kahraman)**
-    *   Süre: 1 Gün (G19) | Öncül: Pazar Analizi | Durum: Tamamlandı | Durum: Kilometre Taşı
-3.  **Teknik Gereksinim Dokümanı ve Ürün Kapsam Bildirimi (Batuhan Özdoğan)**
-    *   Süre: 2 Gün (G19-20) | Öncül: Pazar Analizi | Durum: Tamamlandı | Durum: Kritik Yol
-4.  **Kullanıcı persona tanımlamaları ve anket çalışmaları (Batuhan Özdoğan)**
-    *   Süre: 2 Gün (G19-20) | Öncül: Pazar Analizi | Durum: Tamamlandı
-5.  **Patent ve telif hakkı taramalarının yapılması (Halil İbrahim Kahraman)**
-    *   Süre: 1 Gün (G20) | Öncül: M1 Onayı | Durum: Tamamlandı
-6.  **Proje Başlatma Belgesinin (Project Charter) İmzalanması (Batuhan Özdoğan)**
-    *   Süre: 1 Gün (G21) | Öncül: Teknik Gereksinim | Durum: Tamamlandı
-7.  **Paydaş analizi ve iletişim planının oluşturulması (Batuhan Özdoğan)**
-    *   Süre: 2 Gün (G22-23) | Öncül: Proje Başlatma Belgesi | Durum: Tamamlandı
-8.  **Bütçe kırılım yapısının (CBS) ve maliyet hedeflerinin belirlenmesi (Batuhan Özdoğan)**
-    *   Süre: 1 Gün (G23) | Öncül: Proje Başlatma Belgesi | Durum: Tamamlandı
-9.  **Risk yönetim planı ve ilk risk matrisinin hazırlanması (Halil İbrahim Kahraman)**
-    *   Süre: 2 Gün (G24-25) | Öncül: Paydaş Analizi | Durum: Tamamlandı
+*   **Arayüz Yapısı (Core):** [index.html](file:///c:/Users/Batuhan/Desktop/GPY/index.html) - Semantik HTML5 ve optimize edilmiş DOM yönetimi.
+*   **Tasarım Sistemi & CSS:** [styles.css](file:///c:/Users/Batuhan/Desktop/GPY/styles.css) - Premium Vanilla CSS değişkenleri + dinamik yerleşimler için Tailwind CSS (Play CDN). Karanlık ve aydınlık mod tam uyumluluğu.
+*   **İş Mantığı (Logic):** [app.js](file:///c:/Users/Batuhan/Desktop/GPY/app.js) - Vanilla JavaScript (ES6+) ile durum yönetimi (State Management) ve localStorage veri kalıcılığı.
+*   **Grafikler & İstatistikler:** Karşılaştırmalı bütçe ve aşama grafiklerinin render edilmesi için **Chart.js**.
+*   **Zaman Çizelgesi & Gantt:** Matematiksel CPM (Kritik Yol Metodu) hesaplamalarını ve SVG tabanlı dinamik çizimleri gerçekleştiren özel Gantt motoru.
+*   **İkon Seti & Tipografi:** FontAwesome 6.4.0 vektörel ikon kütüphanesi ve Google Fonts Outfit yazı tipi.
 
-### FAZ 2: TASARIM VE DONANIM AR-GE (Zaman Aralığı: G26-40)
-*Genel Sorumlu: Halil İbrahim Kahraman*
+---
 
-10. **Alüminyum gövde 3D CAD çizimi ve termal simülasyon testleri (Halil İbrahim Kahraman)**
-    *   Süre: 5 Gün (G26-30) | Öncül: Risk Yönetim Planı | Durum: Devam Ediyor | Durum: Kritik Yol
-11. **Intel Goshen Ridge tabanlı Thunderbolt 4 şematik tasarımı (Donanım Uzmanı)**
-    *   Süre: 4 Gün (G28-31) | Öncül: Risk Yönetim Planı | Durum: Devam Ediyor
-12. **PCIe Gen4 hatları ve katmanlı PCB layout çizimi (Donanım Uzmanı)**
-    *   Süre: 5 Gün (G31-35) | Öncül: CAD Çizimi | Durum: Bekliyor | Durum: Kritik Yol
-13. **M2: İlk Donanım Prototipi (PCB v1.0) Üretim Onayı (Halil İbrahim Kahraman)**
-    *   Süre: 1 Gün (G36) | Öncül: PCB Layout | Durum: Bekliyor | Durum: Kilometre Taşı
-14. **Sinyal bütünlüğü (SI) ve güç bütünlüğü (PI) simülasyonları (Donanım Uzmanı)**
-    *   Süre: 4 Gün (G36-39) | Öncül: PCB Layout | Durum: Bekliyor
-15. **Komponent tedarik listesinin (BOM) kesinleştirilmesi (Batuhan Özdoğan)**
-    *   Süre: 2 Gün (G39-40) | Öncül: Sinyal Bütünlüğü | Durum: Bekliyor
+## 📈 Proje Zaman Planı Akış Şeması
 
-### FAZ 3: GÖMÜLÜ YAZILIM VE ENTEGRASYON (Zaman Aralığı: G41-50)
-*Genel Sorumlu: Gömülü Yazılım (Kıdemli Geliştirici)*
+Aşağıdaki şemada proje fazlarının ve kritik yol görevlerinin zaman çizgisi ve kilometre taşları (Milestones) gösterilmiştir:
 
-16. **ARM tabanlı NVMe kontrolcü çekirdek yazılımının yazılması (Kıdemli Geliştirici)**
-    *   Süre: 5 Gün (G41-45) | Öncül: Sinyal Bütünlüğü | Durum: Bekliyor | Durum: Kritik Yol
-17. **TRIM ve Aşınma Dengeleme algoritmalarının entegrasyonu (Kıdemli Geliştirici)**
-    *   Süre: 3 Gün (G44-46) | Öncül: NVMe Çekirdek Yazılımı | Durum: Bekliyor
-18. **Thunderbolt 4 köprü denetleyicisi firmware konfigürasyonu (Kıdemli Geliştirici)**
-    *   Süre: 4 Gün (G45-48) | Öncül: NVMe Çekirdek Yazılımı | Durum: Bekliyor | Durum: Kritik Yol
-19. **macOS Plug-and-Play ve Windows Sürücü Uyumluluk Testleri (Kıdemli Geliştirici)**
-    *   Süre: 3 Gün (G48-50) | Öncül: Thunderbolt 4 Köprü | Durum: Bekliyor
-20. **M3: Firmware v1.0 Alpha Sürümünün Yayını (Batuhan Özdoğan)**
-    *   Süre: 1 Gün (G50) | Öncül: Thunderbolt 4 Köprü | Durum: Bekliyor | Durum: Kilometre Taşı
+```mermaid
+gantt
+    title ApexDrive Pro Proje Zaman Planı (G16 - G60)
+    dateFormat  X
+    axisFormat Gün %h
+    
+    section Faz 1: Başlatma
+    Pazar Analizi (1.1)               :active, p1, 16, 19
+    M1: Tasarım Onayı (1.2)           :milestone, p2, 19, 19
+    Teknik Gereksinim (1.3)           :active, p3, 19, 21
+    Charter İmzalanması (1.6)         :active, p4, 21, 22
+    Risk Planlama (1.9)               :p5, 24, 26
+    
+    section Faz 2: Tasarım
+    3D CAD & Simülasyon (2.1)         :crit, active, p6, 26, 31
+    Thunderbolt Şematik (2.2)         :active, p7, 28, 32
+    PCB Layout (2.3)                  :crit, p8, 31, 36
+    M2: Prototip Onayı (2.4)          :milestone, p9, 36, 36
+    
+    section Faz 3: Geliştirme
+    NVMe Çekirdek Yazılımı (3.1)      :crit, p10, 41, 46
+    Firmware Konfigürasyonu (3.3)     :crit, p11, 45, 49
+    M3: Alpha Sürüm Yayını (3.5)      :milestone, p12, 50, 50
+    
+    section Faz 4: Test & Kapanış
+    Termal Stres Testleri (4.1)       :crit, p13, 51, 55
+    Fiziksel Dayanıklılık (4.3)       :p14, 55, 57
+    Kapanış Raporu (4.5)              :p15, 58, 60
+    M4: Proje Başarı Onayı (4.6)      :milestone, p16, 60, 60
+```
 
-### FAZ 4: TEST, KALİTE GÜVENCE VE KAPANIŞ (Zaman Aralığı: G51-60)
-*Genel Sorumlu: PM / QA Ekibi*
+---
 
-21. **Sürekli yük altında termal throttling ve veri transfer stres testleri (Halil İbrahim Kahraman)**
-    *   Süre: 4 Gün (G51-54) | Öncül: M3 Alpha Yayını | Durum: Bekliyor | Durum: Kritik Yol
-22. **Elektromanyetik Uyumluluk CE/FCC laboratuvar ön testleri (Donanım Uzmanı)**
-    *   Süre: 3 Gün (G53-55) | Öncül: Termal Throttling Testleri | Durum: Bekliyor
-23. **Düşme, darbe ve fiziksel dayanıklılık Donanım QA testleri (Halil İbrahim Kahraman)**
-    *   Süre: 2 Gün (G55-56) | Öncül: Termal Throttling Testleri | Durum: Bekliyor
-24. **Seri üretim öncesi son ürün paketleme ve kutu tasarımı onayı (Pazarlama / Ajans)**
-    *   Süre: 2 Gün (G56-57) | Öncül: Donanım QA Testleri | Durum: Bekliyor
-25. **Proje Kapanış Raporunun hazırlanması ve kazanılan dersler dökümü (Batuhan Özdoğan)**
-    *   Süre: 3 Gün (G58-60) | Öncül: Paketleme Onayı | Durum: Bekliyor
-26. **M4: Proje Başarı Onayı ve Seri Üretime Devir (Batuhan Özdoğan)**
-    *   Süre: 1 Gün (G60) | Öncül: Proje Kapanış Raporu | Durum: Bekliyor | Durum: Kilometre Taşı
+## ⚡ Termal Telemetri Simülatör Mantığı
+
+Uygulamanın **Donanım Vitrini** sekmesinde yer alan termal simülatör, bir SSD'nin yük altındaki çalışma durumunu ve koruma mekanizmalarını canlandırır. Bu durum makinesinin akış diyagramı aşağıdadır:
+
+```mermaid
+stateDiagram-v2
+    [*] --> Idle: Başlangıç (Sıcaklık: 35°C, Hız: 7100 MB/s, Fan: 0 RPM)
+    Idle --> YazmaIsınma: Testi Başlat (Yazma Yükü Bindir)
+    state YazmaIsınma {
+        [*] --> SıcaklıkArtışı : Her 350 ms'de +1.5°C
+        SıcaklıkArtışı --> FanAktif : Sıcaklık >= 50°C
+        FanAktif --> Throttling : Sıcaklık >= 70°C
+    }
+    note right of FanAktif
+        Maglev PWM Fan tetiklenir (4500 RPM)
+    end note
+    note right of Throttling
+        Termal Throttling moduna geçilir!
+        Kırmızı alarm yanıp söner.
+        Yazma hızı 7100 -> 3200 MB/s düşer.
+    end note
+    Throttling --> Soğuma : Fan çalışmaya devam eder
+    Soğuma --> Stabilize : Sıcaklık dengelenir (~60°C)
+    Stabilize --> Idle : Testi Sıfırla
+```
 
 ---
 
 ## 👥 Ekip Kaynakları ve Bütçe Dağılımı
 
-Toplam proje bütçesi (varsayılan ₺850.000), aşağıdaki beş ana ekip kaynağına atanmıştır:
+Toplam proje bütçesi (₺850.000), aşağıdaki beş ana ekip kaynağına atanmıştır:
 
 | Çalışan / Ekip | Rol | Günlük Ücret | Planlanan Limit (₺) | Gerçekleşen Harcama (₺) | Durum |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Batuhan Özdoğan** | PM / Proje Yöneticisi | ₺2.500 | ₺120.000 | ₺50.000 | Aktif |
-| **Halil İbrahim Kahraman** | Ar-Ge / Mekanik Tasarım | ₺2.000 | ₺250.000 | ₺150.000 | Aktif |
-| **Kıdemli Geliştirici** | Gömülü Yazılım Mühendisi | ₺1.800 | ₺200.000 | ₺80.000 | Aktif |
-| **Donanım Uzmanı** | Donanım / PCB Mühendisi | ₺1.600 | ₺180.000 | ₺100.000 | Aktif |
-| **Pazarlama / Ajans** | Lansman & Pazarlama | ₺1.200 | ₺100.000 | ₺0 | Beklemede |
+| **Batuhan Özdoğan** | PM / Proje Yöneticisi | ₺2.500 | ₺120.000 | ₺50.000 | <span style="color:#10b981">● Aktif</span> |
+| **Halil İbrahim Kahraman** | Ar-Ge / Mekanik Tasarım | ₺2.000 | ₺250.000 | ₺150.000 | <span style="color:#10b981">● Aktif</span> |
+| **Kıdemli Geliştirici** | Gömülü Yazılım Mühendisi | ₺1.800 | ₺200.000 | ₺80.000 | <span style="color:#10b981">● Aktif</span> |
+| **Donanım Uzmanı** | Donanım / PCB Mühendisi | ₺1.600 | ₺180.000 | ₺100.000 | <span style="color:#10b981">● Aktif</span> |
+| **Pazarlama / Ajans** | Lansman & Pazarlama | ₺1.200 | ₺100.000 | ₺0 | <span style="color:#f59e0b">● Beklemede</span> |
 
 ---
 
-## ⚡ Kurulum ve Çalıştırma
+## 🚀 Kurulum ve Yerel Çalıştırma
 
-Uygulama, bağımlılığı olmayan (sıfır dependency) bir statik istemci uygulamasıdır. Herhangi bir derleme (build) veya kurulum adımı gerektirmez.
+Uygulama, bağımlılığı olmayan (sıfır dependency) statik bir istemci uygulamasıdır. Herhangi bir derleme (build) veya paket yükleme adımı gerektirmez.
 
-### Yerel Sunucu (Local Server) ile Çalıştırma
+### Hızlı Kurulum
 
-Proje dosyalarının tarayıcı güvenlik politikalarını (CORS/ES Modülleri vb.) ihlal etmeden çalışabilmesi için yerel bir HTTP sunucusu üzerinden sunulması önerilir:
+Proje dosyalarının tarayıcı güvenlik politikalarını (CORS/ES Modülleri vb.) ihlal etmeden sorunsuz çalışabilmesi için yerel bir HTTP sunucusu üzerinden sunulması önerilir:
 
-1.  Proje dizininde bir terminal açın.
-2.  Aşağıdaki komutlardan herhangi biriyle yerel bir sunucu başlatın:
+1.  **Projeyi Klonlayın veya İndirin:**
+    ```bash
+    git clone https://github.com/0batuhan/ApexDrive-Pro.git
+    cd ApexDrive-Pro
+    ```
 
-    *   **Node.js yüklüyse:**
+2.  **Yerel Sunucu Başlatın (Aşağıdaki yöntemlerden birini seçin):**
+
+    *   **Node.js (LTS) Yüklüyse:**
         ```bash
         npx http-server -p 8080
         ```
-    *   **Python yüklüyse:**
+    *   **Python (v3+) Yüklüyse:**
         ```bash
         python -m http.server 8080
         ```
-3.  Tarayıcınızda `http://localhost:8080` adresini açarak uygulamayı kullanmaya başlayabilirsiniz.
+    *   **VS Code Kullanıyorsanız:**
+        Projeyi açıp sağ alt köşedeki **Go Live** (Live Server eklentisi) butonuna basabilirsiniz.
+
+3.  **Tarayıcıda Açın:**
+    Tarayıcınızda `http://localhost:8080` adresini açarak uygulamayı kullanmaya başlayabilirsiniz.
 
 ---
 
 ## 💾 Tarayıcı Depolama Yönetimi (Cache Control)
 
-Portal, tarayıcıda yapılan tüm veri değişikliklerini (yeni görev ekleme, bütçe güncelleme, durum değiştirme) otomatik olarak `localStorage` üzerinde yedekler. 
+Portal, tarayıcıda yapılan tüm veri değişikliklerini (yeni görev ekleme, bütçe güncelleme, durum değiştirme, risk/ekip güncellemeleri) otomatik olarak tarayıcının `localStorage` nesnesinde yedekler.
 
-Eğer yeni güncellemelerin veya şablon değişikliklerinin tarayıcınızda görünmediğini fark ederseniz:
-*   [app.js](file:///c:/Users/Batuhan/Desktop/GPY/app.js) dosyasındaki `CURRENT_DATA_VERSION` sürüm kodunu güncelleyebilirsiniz. Bu işlem, tarayıcının eski yerel depolama önbelleğini otomatik olarak temizleyerek en güncel şablon verilerinin yüklenmesini sağlar.
-#   A p e x D r i v e - P r o  
- #   A p e x D r i v e - P r o  
- 
+> [!TIP]
+> Eğer yeni güncellemelerin veya şablon değişikliklerinin tarayıcınızda görünmediğini fark ederseniz:
+> [app.js](file:///c:/Users/Batuhan/Desktop/GPY/app.js) dosyasındaki `CURRENT_DATA_VERSION` sürüm kodunu güncelleyebilirsiniz. Bu işlem, tarayıcının eski yerel depolama önbelleğini otomatik olarak temizleyerek en güncel şablon verilerinin yüklenmesini sağlar.
+
+---
+
+## 👨‍💻 Proje Ekibi ve Katkıda Bulunanlar
+
+*   **Batuhan Özdoğan** - *Proje Yöneticisi & Baş Geliştirici*
+*   **Halil İbrahim Kahraman** - *Ar-Ge & Mekanik Tasarım Lideri*
