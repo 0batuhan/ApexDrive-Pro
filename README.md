@@ -200,4 +200,5 @@ Portal, tarayıcıda yapılan tüm veri değişikliklerini (yeni görev ekleme, 
 Eğer yeni güncellemelerin veya şablon değişikliklerinin tarayıcınızda görünmediğini fark ederseniz:
 *   [app.js](file:///c:/Users/Batuhan/Desktop/GPY/app.js) dosyasındaki `CURRENT_DATA_VERSION` sürüm kodunu güncelleyebilirsiniz. Bu işlem, tarayıcının eski yerel depolama önbelleğini otomatik olarak temizleyerek en güncel şablon verilerinin yüklenmesini sağlar.
 #   A p e x D r i v e - P r o  
+ #   A p e x D r i v e - P r o  
  
