@@ -102,7 +102,7 @@ body {
 }
 
 .gantt-left-panel {
-    width: 380px;
+    width: 480px;
     flex-shrink: 0;
     border-right: 1px solid var(--gantt-border) !important;
     overflow-y: hidden; /* Scroll synchronized with right panel */
@@ -132,6 +132,29 @@ body {
     font-size: 12px;
     transition: background-color 0.15s;
     background-color: var(--gantt-bg);
+    min-width: 100%;
+    width: max-content;
+}
+
+#gantt-left-rows {
+    overflow-x: auto;
+    overflow-y: auto;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge */
+}
+
+#gantt-left-rows::-webkit-scrollbar {
+    height: 6px;
+    width: 0px; /* Hide vertical scrollbar */
+}
+
+#gantt-left-rows::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 4px;
+}
+
+#gantt-left-rows::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
 }
 
 .gantt-left-row:hover {
